@@ -1,0 +1,5 @@
+La Tercera Internacional, también conocida como la Internacional Comunista, fue una organización internacional de partidos comunistas y movimientos revolucionarios fundada en 1919. Su objetivo era promover la revolución mundial y establecer un sistema socialista en todo el mundo.
+
+La Tercera Internacional fue disuelta en 1943, después de que la Unión Soviética se aliara con los Estados Unidos y el Reino Unido en la Segunda Guerra Mundial. Sin embargo, muchos de los partidos comunistas que habían sido miembros de la Tercera Internacional continuaron existiendo después de su disolución.
+
+La Tercera Internacional tuvo un impacto significativo en la historia del siglo XX. Fue una fuerza importante en la promoción del comunismo en todo el mundo, y también fue un factor importante en la Guerra Fría.
