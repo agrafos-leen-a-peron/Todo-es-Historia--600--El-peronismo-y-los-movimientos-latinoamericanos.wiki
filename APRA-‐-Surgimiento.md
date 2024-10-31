@@ -38,6 +38,8 @@ de mano de obra y presionaba a la baja a los salarios.
 Ante la falta de oportunidades en el sector formal, muchos trabajadores se vieron obligados a recurrir al sector informal,
 donde las condiciones laborales eran aun mas precarias  y los derechos laborales practicamente inexistentes.
 
+# La inmigracion europea y la organizacion sindical
+
 Si bien Peru y otros paises de Latinoamerica recibieron un flujo de inmigrantes europeos, en Argentina fue un fenomeno de gran magnitud y trascendencia
 historica, que transformo profundamente la sociedad argentina. En el resto de los paises la intensidad y el impacto de este proceso fueron mucho menores
 en comparacion.
