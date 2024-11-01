@@ -7,7 +7,7 @@ El socialismo militar boliviano no surgió de la noche a la mañana, sino que fu
 
 * Guerra del Chaco (1932-1935): Este conflicto bélico con Paraguay dejó a Bolivia debilitada económica y socialmente, generando un profundo sentimiento de nacionalismo y la necesidad de reconstruir el país.
 * Crisis económica mundial: La Gran Depresión afectó a la economía boliviana, dependiente de la exportación de materias primas, agravando la situación del país.
-Descontento social: Existía un creciente descontento social, especialmente entre los sectores obreros y campesinos, que demandaban mejores condiciones de vida y una mayor participación en la vida política.
+* Descontento social: Existía un creciente descontento social, especialmente entre los sectores obreros y campesinos, que demandaban mejores condiciones de vida y una mayor participación en la vida política.
 
 ## Características Principales
 
