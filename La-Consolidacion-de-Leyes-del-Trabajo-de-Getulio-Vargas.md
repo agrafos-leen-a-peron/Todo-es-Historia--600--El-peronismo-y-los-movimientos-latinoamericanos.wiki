@@ -1,4 +1,4 @@
-La *Consolidação das Leis do Trabalho* (Consolidación de las Leyes del Trabajo, CLT) de Brasil fue promulgada en 1943, durante el _Estado Novo_, el período más autoritario del gobierno de Getúlio Vargas. 
+La *Consolidação das Leis do Trabalho* (Consolidación de las Leyes del Trabajo, CLT) de Brasil fue promulgada en 1943, durante el _Estado Novo_, durante el gobierno de Getúlio Vargas. 
 Esta consolidación representó un hito en la legislación laboral brasileña, ya que reunió en un solo texto legal las diversas normas laborales dispersas en diferentes decretos y leyes, que habían sido promulgadas desde el inicio del Estado Novo en 1937.
 
 La CLT fue el resultado de un proceso de recopilación, sistematización y unificación de las normas laborales existentes. 
